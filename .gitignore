@@ -1,0 +1,18 @@
+node_modules
+dist
+.turbo
+
+# Expo / React Native
+.expo
+ios/build
+android/build
+*.orig.*
+
+# IDE / Tools
+.idea/
+.claude/
+
+# Misc
+.DS_Store
+*.log
+coverage

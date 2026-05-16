@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Gymflow",
+    "slug": "gymflow",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "newArchEnabled": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-native",
+    "lib": ["ES2022"],
+    "paths": {
+      "@gymflow/shared": ["../../packages/shared/src/index.ts"]
+    }
+  },
+  "include": ["src", "App.tsx"]
+}
